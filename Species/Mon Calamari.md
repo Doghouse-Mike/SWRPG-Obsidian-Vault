@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Mon Calamari begin the game with one rank in Knowledge (Education). They still may not train Knowledge (Education) above rank 2 during character creation"
 extra_abilities:
   - "Amphibious"
-chargen_free_ranks:
-  - "Education (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

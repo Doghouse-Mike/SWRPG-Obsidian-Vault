@@ -20,8 +20,6 @@ special_abilities: "Kel Dors begin the game with one rank in Knowledge (Educatio
 extra_abilities:
   - "Dark Vision"
   - "Atmospheric Requirement"
-chargen_free_ranks:
-  - "Education (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

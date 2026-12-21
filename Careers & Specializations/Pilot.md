@@ -9,17 +9,6 @@ categories:
   - "[[Category - Rebel Ranks]]"
   - "[[Category - Smuggler]]"
   - "[[Category - Specialization]]"
-tree_links_down:
-  - "1111"
-  - "1111"
-  - "1011"
-  - "1011"
-tree_links_right:
-  - "000"
-  - "101"
-  - "001"
-  - "100"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

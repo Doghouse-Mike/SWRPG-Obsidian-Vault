@@ -16,17 +16,6 @@ career_skills:
   - "[[Ranged - Light (Ag)|Ranged (Light)]]"
   - "[[Resilience (Br)|Resilience]]"
   - "[[Vigilance (Will)|Vigilance]]"
-tree_links_down:
-  - "1111"
-  - "1110"
-  - "1111"
-  - "0101"
-tree_links_right:
-  - "000"
-  - "101"
-  - "111"
-  - "001"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

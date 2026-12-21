@@ -19,11 +19,6 @@ wound_threshold: 10
 strain_threshold: 10
 starting_xp: 110
 special_abilities: "Humans start the game with one rank each in two different non-career skills of their choice. They still may not train these skills above rank 2 at character creation"
-chargen_free_ranks:
-  - "any non-career skill"
-  - "any non-career skill"
-chargen_notes:
-  - "The two free ranks must be in two different non-career skills."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

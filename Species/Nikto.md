@@ -17,8 +17,6 @@ wound_threshold: 11
 strain_threshold: 10
 starting_xp: 100
 special_abilities: "Each Nikto subspecies has its own special abilities, listed here"
-chargen_notes:
-  - "Choose a sub-species; each has its own abilities (see the species note)."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -13,17 +13,6 @@ career_skills:
   - "[[Melee (Br)|Melee]]"
   - "[[Resilience (Br)|Resilience]]"
   - "[[Vigilance (Will)|Vigilance]]"
-tree_links_down:
-  - "1111"
-  - "1001"
-  - "1101"
-  - "1011"
-tree_links_right:
-  - "000"
-  - "101"
-  - "111"
-  - "010"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

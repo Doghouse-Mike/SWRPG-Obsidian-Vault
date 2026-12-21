@@ -19,8 +19,6 @@ wound_threshold: 10
 strain_threshold: 10
 starting_xp: 110
 special_abilities: "Corellians begin the game with one rank in Piloting (Planetary) or Piloting (Space). Because Corellians are naturally exceptional pilots and grow up handling swoops, airspeeders, and spacecraft from a young age, they may train Piloting up to rank 3 during character creation"
-chargen_free_ranks:
-  - "Piloting - Planetary (Ag) | Piloting - Space (Ag)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

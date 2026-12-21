@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Chiss begin the game with one rank in Cool. They still may not train Cool above rank 2 during character creation"
 extra_abilities:
   - "Infravision"
-chargen_free_ranks:
-  - "Cool (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

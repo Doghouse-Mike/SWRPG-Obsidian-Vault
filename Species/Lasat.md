@@ -19,8 +19,6 @@ starting_xp: 90
 special_abilities: "Lasats begin the game with one rank in either Brawl or Knowledge (Lore). They still may not train either skill above rank 2 during character creation"
 extra_abilities:
   - "Prehensile Feet"
-chargen_free_ranks:
-  - "Brawl (Br) | Lore (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

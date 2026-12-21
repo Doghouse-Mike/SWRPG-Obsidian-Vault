@@ -17,9 +17,6 @@ wound_threshold: 10
 strain_threshold: 10
 starting_xp: 100
 special_abilities: "Klatooinians begin the game with one rank in either Brawl or Ranged (Heavy) or Ranged (Light). In addition, a Klatooinian starts the game with one additional rank of one non-career skill of \\[their\\] choice. \\[They\\] may not train any of these skills above rank 2 during character creation"
-chargen_free_ranks:
-  - "Brawl (Br) | Ranged - Heavy (Ag) | Ranged - Light (Ag)"
-  - "any non-career skill"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

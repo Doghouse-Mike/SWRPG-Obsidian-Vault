@@ -19,11 +19,6 @@ starting_xp: 100
 special_abilities: "Dathomirians begin the game with one rank in Coercion and one rank in Survival. They still may not train these skills above rank 2 during character creation"
 extra_abilities:
   - "Harsh Upbringing"
-chargen_free_ranks:
-  - "Coercion (Will)"
-  - "Survival (Cun)"
-chargen_free_talents:
-  - "Outdoorsman talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

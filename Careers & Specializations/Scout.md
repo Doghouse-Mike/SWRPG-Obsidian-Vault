@@ -9,17 +9,6 @@ categories:
   - "[[Category - Rebel Ranks]]"
   - "[[Category - Specialization]]"
   - "[[Category - Spy]]"
-tree_links_down:
-  - "1111"
-  - "1111"
-  - "1111"
-  - "1011"
-tree_links_right:
-  - "000"
-  - "111"
-  - "000"
-  - "000"
-  - "110"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

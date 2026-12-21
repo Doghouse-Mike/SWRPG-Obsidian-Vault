@@ -20,9 +20,6 @@ special_abilities: "Anx begin the game with one rank in the Kill with Kindness t
 extra_abilities:
   - "Anatomical Knowledge"
   - "Mood Indicator"
-chargen_free_talents:
-  - "Kill With Kindness talent"
-  - "Lethal Blows talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

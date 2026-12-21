@@ -20,8 +20,6 @@ special_abilities: "Ewoks are usually smaller than average and count as silhouet
 extra_abilities:
   - "Acute Senses"
   - "Low-Tech Users"
-chargen_free_ranks:
-  - "Stealth (Ag) | Survival (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

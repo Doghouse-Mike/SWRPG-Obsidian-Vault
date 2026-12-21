@@ -15,17 +15,6 @@ career_skills:
   - "[[Xenology (Int)|Knowledge (Xenology)]]"
   - "[[Leadership (Pr)|Leadership]]"
   - "[[Negotiation (Pr)|Negotiation]]"
-tree_links_down:
-  - "1011"
-  - "1101"
-  - "1111"
-  - "1011"
-tree_links_right:
-  - "000"
-  - "101"
-  - "101"
-  - "101"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -15,17 +15,6 @@ career_skills:
   - "[[Mechanics (Int)|Mechanics]]"
   - "[[Perception (Cun)|Perception]]"
   - "[[Piloting - Planetary (Ag)|Piloting (Planetary)]]"
-tree_links_down:
-  - "1101"
-  - "1111"
-  - "1110"
-  - "1001"
-tree_links_right:
-  - "000"
-  - "011"
-  - "111"
-  - "111"
-  - "110"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

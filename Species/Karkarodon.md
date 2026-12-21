@@ -20,8 +20,6 @@ special_abilities: "Karkarodons begin the game with one rank in Athletics. They 
 extra_abilities:
   - "Amphibious"
   - "Jaws"
-chargen_free_ranks:
-  - "Athletics (Br)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -9,17 +9,6 @@ categories:
   - "[[Category - Specialization]]"
   - "[[Category - Spy]]"
   - "[[Category - Technician]]"
-tree_links_down:
-  - "1000"
-  - "1111"
-  - "1111"
-  - "1111"
-tree_links_right:
-  - "000"
-  - "011"
-  - "011"
-  - "111"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

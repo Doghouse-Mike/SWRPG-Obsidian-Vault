@@ -9,17 +9,6 @@ categories:
   - "[[Category - Rebel Ranks]]"
   - "[[Category - Specialization]]"
   - "[[Category - Technician]]"
-tree_links_down:
-  - "1111"
-  - "1111"
-  - "1111"
-  - "1111"
-tree_links_right:
-  - "000"
-  - "111"
-  - "111"
-  - "110"
-  - "000"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

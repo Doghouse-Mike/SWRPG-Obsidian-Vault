@@ -8,17 +8,6 @@ categories:
   - "[[Category - Explorer]]"
   - "[[Category - Rebel Ranks]]"
   - "[[Category - Specialization]]"
-tree_links_down:
-  - "1001"
-  - "1101"
-  - "1001"
-  - "1001"
-tree_links_right:
-  - "000"
-  - "111"
-  - "001"
-  - "110"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

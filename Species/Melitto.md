@@ -20,8 +20,6 @@ special_abilities: "Melittos begin the game with one rank in Perception. They st
 extra_abilities:
   - "Sightless Vision"
   - "Reliant on Toxins"
-chargen_free_ranks:
-  - "Perception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

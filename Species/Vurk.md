@@ -20,8 +20,6 @@ special_abilities: "Vurks begin the game with one rank in Negotiation. They stil
 extra_abilities:
   - "Amphibious"
   - "Cold Blooded"
-chargen_free_ranks:
-  - "Negotiation (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

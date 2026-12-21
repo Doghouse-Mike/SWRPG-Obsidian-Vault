@@ -19,8 +19,6 @@ starting_xp: 80
 special_abilities: "Shistavanens begin the game with one rank in either Brawl or Survival. They still may not train Brawl or Survival above rank 2 during character creation"
 extra_abilities:
   - "Hunter's Instincts"
-chargen_free_ranks:
-  - "Brawl (Br) | Survival (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

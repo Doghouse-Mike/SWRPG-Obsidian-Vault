@@ -20,8 +20,6 @@ starting_xp: 95
 special_abilities: "Devaronians begin the game with one rank in Survival or Deception. They still may not train Survival or Deception above rank 2 during character creation"
 extra_abilities:
   - "Resilient Metabolism"
-chargen_free_ranks:
-  - "Survival (Cun) | Deception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

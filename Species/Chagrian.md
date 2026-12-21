@@ -20,10 +20,6 @@ special_abilities: "Chagrians begin the game with one rank in Resilience. They s
 extra_abilities:
   - "Amphibious"
   - "Knowledge Specialization"
-chargen_free_ranks:
-  - "Resilience (Br)"
-chargen_free_talents:
-  - "Knowledge Specialization talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

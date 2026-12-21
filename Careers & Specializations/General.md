@@ -14,17 +14,6 @@ career_skills:
   - "[[Lore (Int)|Knowledge (Lore)]]"
   - "[[Lightsaber (Br)|Lightsaber]]"
   - "[[Piloting - Space (Ag)|Piloting (Space)]]"
-tree_links_down:
-  - "0110"
-  - "0110"
-  - "1111"
-  - "0111"
-tree_links_right:
-  - "000"
-  - "111"
-  - "101"
-  - "101"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -22,10 +22,6 @@ starting_xp: 100
 special_abilities: "Kaminoans begin the game with one rank in Medicine. They still may not train Medicine above rank 2 during character creation. They also start the game with one rank in the Researcher talent"
 extra_abilities:
   - "Expressionless"
-chargen_free_ranks:
-  - "Medicine (Int)"
-chargen_free_talents:
-  - "Researcher talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

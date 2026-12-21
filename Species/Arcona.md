@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Arcona begin the game with one rank in Vigilance. They still may not train Vigilance above rank 2 during character creation. When making skill checks, Arcona may remove a setback die imposed due to arid or hot environmental conditions"
 extra_abilities:
   - "Mood Readers"
-chargen_free_ranks:
-  - "Vigilance (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -20,11 +20,6 @@ starting_xp: 100
 special_abilities: "Clones start the game with one rank in Knowledge (Warfare) and one rank in Resilience. They still may not train these skills above rank 2 during character creation"
 extra_abilities:
   - "Kamino Training"
-chargen_free_ranks:
-  - "Warfare (Int)"
-  - "Resilience (Br)"
-chargen_free_talents:
-  - "Physical Training talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

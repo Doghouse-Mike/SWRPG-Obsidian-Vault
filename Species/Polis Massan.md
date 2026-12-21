@@ -20,8 +20,6 @@ special_abilities: "Polis Massans begin the game with one rank in Medicine. They
 extra_abilities:
   - "No Vocal Chords"
   - "Telepathy"
-chargen_free_ranks:
-  - "Medicine (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

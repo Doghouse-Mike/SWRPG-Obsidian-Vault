@@ -7,17 +7,6 @@ categories:
   - "[[Category - Rebel Ranks]]"
   - "[[Category - Specialization]]"
   - "[[Category - Universal]]"
-tree_links_down:
-  - "1111"
-  - "1111"
-  - "0111"
-  - "1010"
-tree_links_right:
-  - "000"
-  - "000"
-  - "100"
-  - "111"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

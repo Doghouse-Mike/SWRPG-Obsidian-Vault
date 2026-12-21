@@ -19,8 +19,6 @@ starting_xp: 110
 special_abilities: "Pantorans begin the game with one rank in either Cool or Negotiation. They still may not train Cool or Negotiation above rank 2 during character creation"
 extra_abilities:
   - "Tundra Dwellers"
-chargen_free_ranks:
-  - "Cool (Pr) | Negotiation (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

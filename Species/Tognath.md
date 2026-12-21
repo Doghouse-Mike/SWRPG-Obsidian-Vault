@@ -20,11 +20,6 @@ special_abilities: "Cybernetic implants and specialized lenses for their compoun
 extra_abilities:
   - "Primitive Nerves"
   - "Atmospheric Requirement"
-chargen_free_ranks:
-  - "Coordination (Ag)"
-  - "Perception (Cun)"
-chargen_notes:
-  - "These ranks come from cybernetics that count as one implant. Starts with a breath mask."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

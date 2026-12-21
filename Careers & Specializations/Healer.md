@@ -14,17 +14,6 @@ career_skills:
   - "[[Lore (Int)|Knowledge (Lore)]]"
   - "[[Leadership (Pr)|Leadership]]"
   - "[[Negotiation (Pr)|Negotiation]]"
-tree_links_down:
-  - "1110"
-  - "1101"
-  - "1111"
-  - "1010"
-tree_links_right:
-  - "000"
-  - "101"
-  - "110"
-  - "000"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

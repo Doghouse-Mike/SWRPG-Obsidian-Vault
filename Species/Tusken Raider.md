@@ -20,8 +20,6 @@ special_abilities: "Tusken Raiders begin the game with one rank in Survival. The
 extra_abilities:
   - "Bantha Riders"
   - "Water Reclamator"
-chargen_free_ranks:
-  - "Survival (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

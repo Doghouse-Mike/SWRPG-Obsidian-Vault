@@ -19,8 +19,6 @@ starting_xp: 90
 special_abilities: "Kallerans begin the game with one rank in Streetwise. They still may not train Streetwise above rank 2 during character creation"
 extra_abilities:
   - "Hypersensitive Antennae"
-chargen_free_ranks:
-  - "Streetwise (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

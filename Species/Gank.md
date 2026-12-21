@@ -19,10 +19,6 @@ starting_xp: 110
 special_abilities: "Ganks begin the game with one rank in Coercion or Vigilance. They still may not train Coercion or Vigilance above rank 2 during character creation"
 extra_abilities:
   - "Cyborg"
-chargen_free_ranks:
-  - "Coercion (Will) | Vigilance (Will)"
-chargen_notes:
-  - "Begins play with up to two cybernetics costing up to 5,000 credits in total (extra Obligation taken for credits can add to this). Add them in Gear, then add their cost back to credits."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

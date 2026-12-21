@@ -20,8 +20,6 @@ special_abilities: "Trandoshans begin the game with one rank in Perception. They
 extra_abilities:
   - "Regeneration"
   - "Claws"
-chargen_free_ranks:
-  - "Perception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

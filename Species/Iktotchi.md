@@ -19,8 +19,6 @@ starting_xp: 90
 special_abilities: "Iktotchi begin the game with one rank in Vigilance. They still may not train Vigilance above rank 2 during character creation"
 extra_abilities:
   - "Precognition"
-chargen_free_ranks:
-  - "Vigilance (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

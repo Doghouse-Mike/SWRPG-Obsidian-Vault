@@ -17,8 +17,6 @@ wound_threshold: 10
 strain_threshold: 9
 starting_xp: 90
 special_abilities: "Weequays begin the game with one rank in Resilience or one rank in Athletics. They still may not train Resilience or Athletics above rank 2 during character creation"
-chargen_free_ranks:
-  - "Resilience (Br) | Athletics (Br)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

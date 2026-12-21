@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Thisspiasians begin the game with one rank in Discipline. They still may not train Discipline above rank 2 during character creation"
 extra_abilities:
   - "Rest and Meditation"
-chargen_free_ranks:
-  - "Discipline (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

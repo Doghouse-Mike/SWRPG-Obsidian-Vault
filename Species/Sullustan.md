@@ -17,10 +17,6 @@ wound_threshold: 10
 strain_threshold: 10
 starting_xp: 100
 special_abilities: "Sullustans begin with 1 rank in Astrogation; they may not train this skill above rank 2 at character creation. They also start with one rank in the Skilled Jockey talent"
-chargen_free_ranks:
-  - "Astrogation (Int)"
-chargen_free_talents:
-  - "Skilled Jockey talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

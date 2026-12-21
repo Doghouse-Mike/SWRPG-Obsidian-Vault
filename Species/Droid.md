@@ -21,14 +21,6 @@ special_abilities: "Droids do not need to eat, sleep, or breathe, and are unaffe
 extra_abilities:
   - "Inorganic"
   - "Mechanical Being"
-chargen_free_talents:
-  - "Enduring talent"
-chargen_career_free_ranks: 6
-chargen_spec_free_ranks: 3
-chargen_notes:
-  - "Free ranks: six of the eight career skills and three of the four starting-specialisation skills (set automatically)."
-  - "Can never gain a Force rating or Force powers."
-  - "Cybernetic implant cap is 6, not Brawn."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

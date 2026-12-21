@@ -20,8 +20,6 @@ special_abilities: "Phydolons begin the game with one rank in Cool or Discipline
 extra_abilities:
   - "Symbiotic Resilience"
   - "Symbiont Isolation"
-chargen_free_ranks:
-  - "Cool (Pr) | Discipline (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -19,9 +19,6 @@ starting_xp: 80
 special_abilities: "Skakoans begin the game with one rank in Knowledge (Education) and one rank in Mechanics. They still may not train either above rank 2 during character creation"
 extra_abilities:
   - "Methane Breather"
-chargen_free_ranks:
-  - "Education (Int)"
-  - "Mechanics (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

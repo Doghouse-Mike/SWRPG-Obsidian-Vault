@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Zabrak begin the game with one rank in Survival. They still may not train Survival above rank 2 during character creation"
 extra_abilities:
   - "Fearsome Countenance"
-chargen_free_ranks:
-  - "Survival (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

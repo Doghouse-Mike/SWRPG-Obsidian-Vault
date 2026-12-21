@@ -13,17 +13,6 @@ career_skills:
   - "[[Melee (Br)|Melee]]"
   - "[[Perception (Cun)|Perception]]"
   - "[[Survival (Cun)|Survival]]"
-tree_links_down:
-  - "0001"
-  - "1001"
-  - "1111"
-  - "1101"
-tree_links_right:
-  - "000"
-  - "110"
-  - "010"
-  - "000"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

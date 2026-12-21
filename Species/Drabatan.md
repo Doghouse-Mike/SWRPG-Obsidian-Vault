@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Drabatans begin the game with one rank in either Charm or Leadership. They still may not train either skill above rank 2 during character creation"
 extra_abilities:
   - "Big Noise"
-chargen_free_ranks:
-  - "Charm (Pr) | Leadership (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

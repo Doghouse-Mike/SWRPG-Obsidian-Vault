@@ -20,8 +20,6 @@ starting_xp: 100
 special_abilities: "Lanniks begin the game with one rank in Streetwise. They still may not train Streetwise above rank 2 during character creation"
 extra_abilities:
   - "Indomitable"
-chargen_free_ranks:
-  - "Streetwise (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

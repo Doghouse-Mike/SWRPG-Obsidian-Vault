@@ -20,8 +20,6 @@ special_abilities: "Verpine begin the game with one rank in Mechanics. They stil
 extra_abilities:
   - "Microvision"
   - "Radio-wave Communication"
-chargen_free_ranks:
-  - "Mechanics (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

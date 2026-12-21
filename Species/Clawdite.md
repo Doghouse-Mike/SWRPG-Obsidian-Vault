@@ -19,8 +19,6 @@ starting_xp: 95
 special_abilities: "Clawdites begin the game with one rank in Resilience. They still may not train Resilience above rank 2 during character creation"
 extra_abilities:
   - "Changeling"
-chargen_free_ranks:
-  - "Resilience (Br)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -19,8 +19,6 @@ starting_xp: 80
 special_abilities: "Selonians begin the game with one rank in Coordination. They still may not train Coordination above rank 2 during character creation. The structure of a Selonian's eyes allows \\[them\\] to see in near total darkness. \\[They\\] may remove all setback dice added to checks due to darkness, though \\[they\\] still cannot see in absolute darkness"
 extra_abilities:
   - "Tail"
-chargen_free_ranks:
-  - "Coordination (Ag)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

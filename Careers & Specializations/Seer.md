@@ -14,17 +14,6 @@ career_skills:
   - "[[Outer Rim (Int)|Knowledge (Outer Rim)]]"
   - "[[Perception (Cun)|Perception]]"
   - "[[Vigilance (Will)|Vigilance]]"
-tree_links_down:
-  - "0101"
-  - "1111"
-  - "1111"
-  - "1110"
-tree_links_right:
-  - "000"
-  - "110"
-  - "110"
-  - "110"
-  - "101"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

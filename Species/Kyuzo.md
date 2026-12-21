@@ -19,8 +19,6 @@ starting_xp: 90
 special_abilities: "Kyuzo begin the game with one rank in Coordination. They still may not train Coordination above rank 2 during character creation"
 extra_abilities:
   - "Dense Musculature"
-chargen_free_ranks:
-  - "Coordination (Ag)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

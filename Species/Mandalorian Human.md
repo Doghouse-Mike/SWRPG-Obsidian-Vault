@@ -19,10 +19,6 @@ wound_threshold: 11
 strain_threshold: 10
 starting_xp: 105
 special_abilities: "Mandalorians begin the game with their choice of either one rank in a combat skill of their choice, or one rank each in two knowledge skills of their choice. They still may not train these skills above rank 2 during character creation"
-chargen_free_ranks:
-  - "any combat skill | any Knowledge skill"
-chargen_notes:
-  - "Either one rank in a combat skill, or one rank each in two Knowledge skills — if you take Knowledge, set species free ranks to 2."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

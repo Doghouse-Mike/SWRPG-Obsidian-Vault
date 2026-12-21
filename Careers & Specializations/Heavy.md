@@ -7,17 +7,6 @@ categories:
   - "[[Category - Hired Gun]]"
   - "[[Category - Soldier]]"
   - "[[Category - Specialization]]"
-tree_links_down:
-  - "1101"
-  - "0101"
-  - "1101"
-  - "1010"
-tree_links_right:
-  - "000"
-  - "110"
-  - "001"
-  - "100"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -17,10 +17,6 @@ wound_threshold: 10
 strain_threshold: 10
 starting_xp: 100
 special_abilities: "Each Mustafarian subspecies has its own special abilities, listed below"
-chargen_free_talents:
-  - "Eye For Detail talent | Enduring talent"
-chargen_notes:
-  - "Choose a sub-species: Norther (Eye for Detail) or Souther (Enduring)."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

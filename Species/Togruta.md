@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Togrutas begin the game with one rank in Perception. They still may not train Perception above rank 2 during character creation"
 extra_abilities:
   - "Pack Instincts"
-chargen_free_ranks:
-  - "Perception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

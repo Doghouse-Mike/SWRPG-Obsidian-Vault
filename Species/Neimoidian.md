@@ -17,8 +17,6 @@ wound_threshold: 11
 strain_threshold: 9
 starting_xp: 90
 special_abilities: "Neimoidians begin the game with one rank in either Deception or Negotiation. They still may not train Deception or Negotiation above rank 2 during character creation"
-chargen_free_ranks:
-  - "Deception (Cun) | Negotiation (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

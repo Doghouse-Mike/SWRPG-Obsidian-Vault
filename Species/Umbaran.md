@@ -20,8 +20,6 @@ special_abilities: "Umbarans begin the game with one rank in Deception. They sti
 extra_abilities:
   - "Entrancing Gaze"
   - "Shadow Dweller"
-chargen_free_ranks:
-  - "Deception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

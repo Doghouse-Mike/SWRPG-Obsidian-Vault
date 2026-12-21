@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Nautolans begin the game with one rank in Athletics. They still may not train Athletics above rank 2 during character creation"
 extra_abilities:
   - "Amphibious"
-chargen_free_ranks:
-  - "Athletics (Br)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

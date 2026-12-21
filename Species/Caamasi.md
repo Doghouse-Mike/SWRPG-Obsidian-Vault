@@ -19,8 +19,6 @@ starting_xp: 100
 special_abilities: "Caamasi begin the game with one rank in either Charm or Discipline. They still may not train Charm or Discipline above rank 2 during character creation"
 extra_abilities:
   - "Memnii"
-chargen_free_ranks:
-  - "Charm (Pr) | Discipline (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

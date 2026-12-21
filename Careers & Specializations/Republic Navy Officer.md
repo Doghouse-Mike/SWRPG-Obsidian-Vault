@@ -7,17 +7,6 @@ categories:
   - "[[Category - Clone Wars Begin]]"
   - "[[Category - Specialization]]"
   - "[[Category - Universal]]"
-tree_links_down:
-  - "0111"
-  - "0111"
-  - "1110"
-  - "0011"
-tree_links_right:
-  - "000"
-  - "100"
-  - "011"
-  - "100"
-  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg
