@@ -19,6 +19,8 @@ starting_xp: 90
 special_abilities: "Falleen begin the game with one rank in Charm. They still may not train Charm above rank 2 during character creation"
 extra_abilities:
   - "Beguiling Pheromones"
+chargen_free_ranks:
+  - "Charm (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

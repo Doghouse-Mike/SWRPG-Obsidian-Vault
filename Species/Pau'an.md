@@ -19,6 +19,8 @@ starting_xp: 95
 special_abilities: "Pau'ans begin the game with one rank in Negotiation or Coercion. They still cannot train Negotiation or Coercion above rank 2 during character creation"
 extra_abilities:
   - "Sensitive Hearing"
+chargen_free_ranks:
+  - "Negotiation (Pr) | Coercion (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

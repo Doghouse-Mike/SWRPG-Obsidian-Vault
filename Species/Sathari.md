@@ -19,6 +19,8 @@ starting_xp: 100
 special_abilities: "Sathari begin with one rank in Coordination. They still may not train Coordination above rank 2 during character creation"
 extra_abilities:
   - "Glider"
+chargen_free_ranks:
+  - "Coordination (Ag)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

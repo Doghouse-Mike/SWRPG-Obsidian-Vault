@@ -19,6 +19,8 @@ starting_xp: 100
 special_abilities: "Arkanians begin the game with one rank in Medicine. They still cannot train Medicine above rank 2 during character creation"
 extra_abilities:
   - "Dark Vision"
+chargen_free_ranks:
+  - "Medicine (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

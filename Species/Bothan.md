@@ -18,6 +18,10 @@ wound_threshold: 10
 strain_threshold: 11
 starting_xp: 100
 special_abilities: "Bothans begin the game with one rank in Streetwise. They still may not train Streetwise above rank 2 during character creation. They also start with one rank in the Convincing Demeanor talent"
+chargen_free_ranks:
+  - "Streetwise (Cun)"
+chargen_free_talents:
+  - "Convincing Demeanor talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

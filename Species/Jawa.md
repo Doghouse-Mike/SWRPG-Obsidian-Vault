@@ -19,6 +19,8 @@ starting_xp: 120
 special_abilities: "Jawas begin the game with one rank in Negotiation or Skulduggery. They still may not train Negotiation or Skulduggery above rank 2 during character creation"
 extra_abilities:
   - "Clever Negotiators"
+chargen_free_ranks:
+  - "Negotiation (Pr) | Skulduggery (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

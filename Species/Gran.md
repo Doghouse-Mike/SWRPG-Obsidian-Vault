@@ -20,6 +20,8 @@ starting_xp: 100
 special_abilities: "Gran begin the game with one rank in Charm or Negotiation. They still may not train Charm or Negotiation above rank 2 in character creation"
 extra_abilities:
   - "Enhanced Vision"
+chargen_free_ranks:
+  - "Charm (Pr) | Negotiation (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -19,6 +19,8 @@ starting_xp: 100
 special_abilities: "Kubaz begin the game with one free rank in Stealth or Survival. They still may not train Stealth or Survival above rank 2 during character creation"
 extra_abilities:
   - "Enhanced Vision"
+chargen_free_ranks:
+  - "Stealth (Ag) | Survival (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

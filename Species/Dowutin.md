@@ -20,6 +20,8 @@ special_abilities: "Dowutins begin the game with one rank in Resilience. They st
 extra_abilities:
   - "Large"
   - "Immovable"
+chargen_free_ranks:
+  - "Resilience (Br)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -16,6 +16,17 @@ career_skills:
   - "[[Ranged - Light (Ag)|Ranged (Light)]]"
   - "[[Ranged - Heavy (Ag)|Ranged (Heavy)]]"
   - "[[Survival (Cun)|Survival]]"
+tree_links_down:
+  - "1101"
+  - "1111"
+  - "1101"
+  - "1111"
+tree_links_right:
+  - "000"
+  - "000"
+  - "011"
+  - "010"
+  - "100"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

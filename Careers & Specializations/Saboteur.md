@@ -16,6 +16,17 @@ career_skills:
   - "[[Piloting - Space (Ag)|Piloting (Space)]]"
   - "[[Ranged - Light (Ag)|Ranged (Light)]]"
   - "[[Vigilance (Will)|Vigilance]]"
+tree_links_down:
+  - "1001"
+  - "0110"
+  - "1101"
+  - "0111"
+tree_links_right:
+  - "000"
+  - "111"
+  - "101"
+  - "010"
+  - "100"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

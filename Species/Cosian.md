@@ -19,6 +19,8 @@ starting_xp: 95
 special_abilities: "Cosians begin the game with one rank in Knowledge (Lore). They still cannot train Knowledge (Lore) above rank 2 during character creation"
 extra_abilities:
   - "Strong Backed"
+chargen_free_ranks:
+  - "Lore (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

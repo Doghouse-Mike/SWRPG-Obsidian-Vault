@@ -17,6 +17,8 @@ wound_threshold: 8
 strain_threshold: 12
 starting_xp: 90
 special_abilities: "Drall begin the game with one rank in Knowledge (Education). They still may not train Knowledge (Education) above rank 2 during character creation. Drall have a mind for problems and solutions. In addition to using \\[their\\] skill or characteristic rating, a Drall adds a boost die to the dice pool when providing skilled assistance"
+chargen_free_ranks:
+  - "Education (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

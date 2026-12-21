@@ -19,6 +19,8 @@ starting_xp: 100
 special_abilities: "Mikkians begin the game with one rank in Discipline. They still may not train Discipline above rank 2 during character creation"
 extra_abilities:
   - "Sensory Tendrils"
+chargen_free_ranks:
+  - "Discipline (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -20,6 +20,8 @@ starting_xp: 100
 special_abilities: "Duros begin the game with one rank in Piloting (Space). They still may not train Piloting (Space) above rank 2 during character creation"
 extra_abilities:
   - "Intuitive Navigation"
+chargen_free_ranks:
+  - "Piloting - Space (Ag)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

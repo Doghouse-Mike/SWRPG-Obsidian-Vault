@@ -22,6 +22,11 @@ extra_abilities:
   - "Aquala"
   - "Ualaq"
   - "Quara"
+chargen_free_ranks:
+  - "Brawl (Br)"
+  - "Resilience (Br) | Survival (Cun) | Perception (Cun) | Athletics (Br) | Coercion (Will)"
+chargen_notes:
+  - "Choose a sub-species: Aquala (Resilience), Ualaq (Survival or Perception) or Quara (Athletics or Coercion). No skill above rank 2 at creation."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

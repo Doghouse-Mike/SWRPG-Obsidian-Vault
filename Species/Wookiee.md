@@ -19,6 +19,8 @@ starting_xp: 90
 special_abilities: "Wookiees begin the game with oner rank in Brawl. They still may not train Brawl above rank 2 during character creation"
 extra_abilities:
   - "Wookiee Rage"
+chargen_free_ranks:
+  - "Brawl (Br)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

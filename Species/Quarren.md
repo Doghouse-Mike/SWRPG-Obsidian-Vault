@@ -20,6 +20,8 @@ special_abilities: "Quarren begin the game with one rank in Negotiation. They st
 extra_abilities:
   - "Amphibious"
   - "Ink Spray"
+chargen_free_ranks:
+  - "Negotiation (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

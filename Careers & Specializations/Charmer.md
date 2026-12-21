@@ -15,6 +15,17 @@ career_skills:
   - "[[Skulduggery (Cun)|Skulduggery]]"
   - "[[Streetwise (Cun)|Streetwise]]"
   - "[[Vigilance (Will)|Vigilance]]"
+tree_links_down:
+  - "1111"
+  - "1011"
+  - "1011"
+  - "1011"
+tree_links_right:
+  - "000"
+  - "010"
+  - "010"
+  - "111"
+  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

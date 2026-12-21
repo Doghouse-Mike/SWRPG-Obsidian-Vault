@@ -19,6 +19,11 @@ starting_xp: 70
 special_abilities: "Hutts begin the game with one rank in the Enduring talent and one rank in the Nobody's Fool talents. Hutts begin the game with one rank in Coercion or Discipline. They still may not train Coercion or Discipline above rank 2 during character creation"
 extra_abilities:
   - "Ponderous"
+chargen_free_ranks:
+  - "Coercion (Will) | Discipline (Will)"
+chargen_free_talents:
+  - "Enduring talent"
+  - "Nobody's Fool talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

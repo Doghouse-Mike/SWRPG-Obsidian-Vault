@@ -20,6 +20,8 @@ special_abilities: "Tholothians begin the game with one rank in Knowledge (Xenol
 extra_abilities:
   - "Cultural Adopters"
   - "Natural Roots"
+chargen_free_ranks:
+  - "Xenology (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

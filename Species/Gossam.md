@@ -19,6 +19,8 @@ starting_xp: 100
 special_abilities: "Gossams begin the game with one rank in Deception. They still may not train Deception above rank 2 during character creation"
 extra_abilities:
   - "Small"
+chargen_free_ranks:
+  - "Deception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

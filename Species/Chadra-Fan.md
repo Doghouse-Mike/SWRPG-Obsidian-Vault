@@ -19,6 +19,8 @@ starting_xp: 90
 special_abilities: "Chadra-Fan are smaller than average and count as silhouette 0. Chadra-Fan begin the game with one rank in Mechanics. They still may not train Mechanics above rank 2 during character creation"
 extra_abilities:
   - "Acute Senses"
+chargen_free_ranks:
+  - "Mechanics (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

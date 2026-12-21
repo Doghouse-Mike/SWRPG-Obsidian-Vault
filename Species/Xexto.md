@@ -19,6 +19,10 @@ starting_xp: 85
 special_abilities: "Xexto begin play with one rank in the Confidence talent"
 extra_abilities:
   - "Additional Limbs"
+chargen_free_talents:
+  - "Confidence talent"
+chargen_notes:
+  - "Additional limbs: one extra free maneuver per turn (still no more than two maneuvers)."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

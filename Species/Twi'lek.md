@@ -22,6 +22,8 @@ starting_xp: 100
 special_abilities: "Twi'leks begin the game with one rank in either Charm or Deception. They still may not train Charm or Deception above rank 2 during character creation"
 extra_abilities:
   - "Desert Dwellers"
+chargen_free_ranks:
+  - "Charm (Pr) | Deception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

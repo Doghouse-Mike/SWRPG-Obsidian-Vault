@@ -19,6 +19,9 @@ starting_xp: 90
 special_abilities: "Muun begin the game with one rank in Knowledge (Education) and one rank in Knowledge (Core Worlds). They still may not train Knowledge (Education) or Knowledge (Core Worlds) above rank 2 during character creation"
 extra_abilities:
   - "Deep Pockets"
+chargen_free_ranks:
+  - "Education (Int)"
+  - "Core Worlds (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

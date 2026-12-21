@@ -9,6 +9,17 @@ categories:
   - "[[Category - On the Fringe]]"
   - "[[Category - Specialization]]"
   - "[[Category - Universal]]"
+tree_links_down:
+  - "1001"
+  - "1111"
+  - "1111"
+  - "1111"
+tree_links_right:
+  - "000"
+  - "000"
+  - "000"
+  - "111"
+  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

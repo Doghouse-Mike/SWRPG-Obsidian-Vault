@@ -19,6 +19,10 @@ starting_xp: 90
 special_abilities: "Dugs begin the game with one rank in Brawl. They still may not train Brawl above rank 2 during character creation"
 extra_abilities:
   - "Born to Ride"
+chargen_free_ranks:
+  - "Brawl (Br)"
+chargen_free_talents:
+  - "Defensive Driving talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

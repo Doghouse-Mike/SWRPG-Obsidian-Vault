@@ -19,6 +19,8 @@ starting_xp: 110
 special_abilities: "Dressellians begin the game with one rank in Survival. They still may not train Survival above rank 2 during character creation"
 extra_abilities:
   - "Primitive"
+chargen_free_ranks:
+  - "Survival (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

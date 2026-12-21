@@ -17,6 +17,8 @@ wound_threshold: 9
 strain_threshold: 10
 starting_xp: 105
 special_abilities: "Bardottans begin the game with one rank in Knowledge (Lore). They still may not train Knowledge (Lore) above rank 2 during character creation"
+chargen_free_ranks:
+  - "Lore (Int)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

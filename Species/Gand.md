@@ -20,6 +20,8 @@ starting_xp: 100
 special_abilities: "Gand begin the game with one rank in Discipline. They still may not train Discipline above rank 2 during character creation"
 extra_abilities:
   - "Ammonia Breathers"
+chargen_free_ranks:
+  - "Discipline (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

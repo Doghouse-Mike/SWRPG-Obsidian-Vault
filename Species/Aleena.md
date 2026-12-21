@@ -19,6 +19,10 @@ starting_xp: 95
 special_abilities: "Aleena begin the game with one rank in Coordination. They still may not train Coordination above rank 2 during character creation. Aleena are smaller than average and count as silhouette 0"
 extra_abilities:
   - "Sturdy Frame"
+chargen_free_ranks:
+  - "Coordination (Ag)"
+chargen_free_talents:
+  - "Durable talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

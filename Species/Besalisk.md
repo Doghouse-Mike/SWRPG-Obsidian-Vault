@@ -19,6 +19,10 @@ starting_xp: 85
 special_abilities: "Besalisks begin the game with one rank in Resilience. They still may not train Resilience above rank 2 during character creation"
 extra_abilities:
   - "Additional Limbs"
+chargen_free_ranks:
+  - "Resilience (Br)"
+chargen_notes:
+  - "Additional limbs: one extra free maneuver per turn (still no more than two maneuvers)."
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

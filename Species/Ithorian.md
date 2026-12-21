@@ -20,6 +20,8 @@ starting_xp: 90
 special_abilities: "Ithorians begin the game with one rank in Survival. They still may not train Survival above rank 2 during character creation"
 extra_abilities:
   - "Ithorian Bellow"
+chargen_free_ranks:
+  - "Survival (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

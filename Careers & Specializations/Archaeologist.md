@@ -15,6 +15,17 @@ career_skills:
   - "[[Perception (Cun)|Perception]]"
   - "[[Piloting - Space (Ag)|Piloting (Space)]]"
   - "[[Survival (Cun)|Survival]]"
+tree_links_down:
+  - "0111"
+  - "1001"
+  - "1011"
+  - "1111"
+tree_links_right:
+  - "000"
+  - "111"
+  - "100"
+  - "111"
+  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

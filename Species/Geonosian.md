@@ -20,6 +20,8 @@ special_abilities: "Geonosians begin with one rank in a skill of their choice. T
 extra_abilities:
   - "Industrious"
   - "Winged"
+chargen_free_ranks:
+  - "any skill"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

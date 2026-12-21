@@ -16,6 +16,17 @@ career_skills:
   - "[[Perception (Cun)|Perception]]"
   - "[[Ranged - Light (Ag)|Ranged (Light)]]"
   - "[[Vigilance (Will)|Vigilance]]"
+tree_links_down:
+  - "1101"
+  - "1101"
+  - "0101"
+  - "0111"
+tree_links_right:
+  - "000"
+  - "001"
+  - "011"
+  - "110"
+  - "100"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

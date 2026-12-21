@@ -17,6 +17,10 @@ wound_threshold: 10
 strain_threshold: 10
 starting_xp: 100
 special_abilities: "Rodians begin the game with one rank in Survival. They still may not train Survival above rank 2 during character creation. Rodians start with one rank in the Expert Tracker talent"
+chargen_free_ranks:
+  - "Survival (Cun)"
+chargen_free_talents:
+  - "Expert Tracker talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -20,6 +20,10 @@ special_abilities: "Chevin begin the game with one rank in Negotiation. They sti
 extra_abilities:
   - "Advanced Olfaction"
   - "Thick Hide"
+chargen_free_ranks:
+  - "Negotiation (Pr)"
+chargen_free_talents:
+  - "Durable talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

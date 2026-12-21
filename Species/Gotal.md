@@ -19,6 +19,8 @@ starting_xp: 100
 special_abilities: "Gotals begin the game with one rank in Perception. They still may not train Perception above rank 2 during chracter creation"
 extra_abilities:
   - "Energy Sensitivity"
+chargen_free_ranks:
+  - "Perception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

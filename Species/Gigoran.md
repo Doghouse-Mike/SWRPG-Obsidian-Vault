@@ -20,6 +20,8 @@ special_abilities: "Gigorans begin the game with one rank in Brawl. They still m
 extra_abilities:
   - "Adapted to the Cold"
   - "Low-Tech"
+chargen_free_ranks:
+  - "Brawl (Br)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

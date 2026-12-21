@@ -19,6 +19,8 @@ starting_xp: 100
 special_abilities: "Eloms begin the game with one rank in Resilience. They still may not train Resilience above rank 2 during character creation"
 extra_abilities:
   - "Digging Claws"
+chargen_free_ranks:
+  - "Resilience (Br)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -16,6 +16,17 @@ career_skills:
   - "[[Ranged - Heavy (Ag)|Ranged (Heavy)]]"
   - "[[Streetwise (Cun)|Streetwise]]"
   - "[[Vigilance (Will)|Vigilance]]"
+tree_links_down:
+  - "1110"
+  - "1111"
+  - "1111"
+  - "1011"
+tree_links_right:
+  - "000"
+  - "111"
+  - "001"
+  - "000"
+  - "110"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

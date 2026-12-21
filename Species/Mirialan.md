@@ -17,6 +17,9 @@ wound_threshold: 11
 strain_threshold: 10
 starting_xp: 100
 special_abilities: "Mirialans begin the game with one rank in Discipline and one rank in Cool. They still may not train Discipline or Cool above rank 2 during character creation"
+chargen_free_ranks:
+  - "Discipline (Will)"
+  - "Cool (Pr)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

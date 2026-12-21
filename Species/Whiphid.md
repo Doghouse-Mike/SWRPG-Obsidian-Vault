@@ -22,6 +22,8 @@ special_abilities: "Whiphids begin the game with one rank in Survival. They stil
 extra_abilities:
   - "Hardy Survivalist"
   - "Tusks"
+chargen_free_ranks:
+  - "Survival (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

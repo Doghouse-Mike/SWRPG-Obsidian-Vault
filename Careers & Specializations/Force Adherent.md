@@ -7,6 +7,17 @@ categories:
   - "[[Category - Early Rebellion]]"
   - "[[Category - Specialization]]"
   - "[[Category - Universal]]"
+tree_links_down:
+  - "1101"
+  - "1001"
+  - "0101"
+  - "1110"
+tree_links_right:
+  - "000"
+  - "111"
+  - "101"
+  - "011"
+  - "101"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -15,6 +15,17 @@ career_skills:
   - "[[Piloting - Planetary (Ag)|Piloting (Planetary)]]"
   - "[[Piloting - Space (Ag)|Piloting (Space)]]"
   - "[[Ranged - Light (Ag)|Ranged (Light)]]"
+tree_links_down:
+  - "0111"
+  - "0110"
+  - "1011"
+  - "1111"
+tree_links_right:
+  - "000"
+  - "101"
+  - "111"
+  - "010"
+  - "001"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -20,6 +20,8 @@ special_abilities: "Ishi Tib begin the game with one rank in Discipline. They st
 extra_abilities:
   - "Amphibious"
   - "Water Dependence"
+chargen_free_ranks:
+  - "Discipline (Will)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

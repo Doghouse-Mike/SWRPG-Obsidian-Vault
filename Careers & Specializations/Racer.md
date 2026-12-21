@@ -13,6 +13,17 @@ career_skills:
   - "[[Perception (Cun)|Perception]]"
   - "[[Skulduggery (Cun)|Skulduggery]]"
   - "[[Stealth (Ag)|Stealth]]"
+tree_links_down:
+  - "0110"
+  - "0110"
+  - "0101"
+  - "1010"
+tree_links_right:
+  - "000"
+  - "111"
+  - "111"
+  - "111"
+  - "111"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

@@ -20,6 +20,8 @@ special_abilities: "Harches begin the game with one rank in Perception. They sti
 extra_abilities:
   - "Additional Limbs"
   - "Venomous Fangs"
+chargen_free_ranks:
+  - "Perception (Cun)"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg

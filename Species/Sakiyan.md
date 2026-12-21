@@ -17,6 +17,10 @@ wound_threshold: 8
 strain_threshold: 10
 starting_xp: 80
 special_abilities: "Sakiyans begin the game with one rank in Perception or Vigilance. They still may not train Perception or Vigilance above rank 2 during character creation. Sakiyans also start with one rank in the Expert Tracker talent"
+chargen_free_ranks:
+  - "Perception (Cun) | Vigilance (Will)"
+chargen_free_talents:
+  - "Expert Tracker talent"
 homebrew: false
 tags:
   - fandom/star-wars-rpg-ffg
